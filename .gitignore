@@ -1,0 +1,5 @@
+yelp_cookie
+yelp_cookie.txt
+*.xlsx
+*.db
+__pycache__/
